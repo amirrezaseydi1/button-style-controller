@@ -1,0 +1,25 @@
+body{
+    font-family: sans-serif;
+    direction: rtl;
+    text-align: center;
+    margin-top: 50px;
+}
+select,button{
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+#myBtn{
+    background: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#randBox{
+    margin-top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
